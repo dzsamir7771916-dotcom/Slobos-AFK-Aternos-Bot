@@ -1,14 +1,14 @@
 {
-  "name": "AFK Bot",
+  "name": "Ask Bot",
   "bot-account": {
     "username": "Slobot00",
-    "password": "",
+    "password": "112233",
     "type": "online"
   },
-  "server": {
+  "server": {mcsmp-R5WS.aternos.me
     "ip": "mcsmp-R5WS.aternos.me",
     "port": 21278,
-    "version": "",
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
