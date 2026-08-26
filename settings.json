@@ -5,7 +5,7 @@
     "password": "112233",
     "type": "online"
   },
-  "server": {mcsmp-R5WS.aternos.me
+  "server": {
     "ip": "mcsmp-R5WS.aternos.me",
     "port": 21278,
     "version": "1.21.11",
